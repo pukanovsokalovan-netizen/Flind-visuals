@@ -1,328 +1,240 @@
-DOCTYPE html>
 
+<!DOCTYPE html>
 <html lang="ru">
-
 <head>
-
     <meta charset="UTF-8">
-
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
     <title>Flind Visuals — Визуалы, которые всегда на твоей стороне</title>
 
     <style>
-
         * {
-
             margin: 0;
-
             padding: 0;
-
             box-sizing: border-box;
-
         }
 
         body {
-
             background: #09090d;
-
             color: white;
-
             font-family: Arial, sans-serif;
-
         }
 
         header {
-
             display: flex;
-
             justify-content: space-between;
-
             align-items: center;
-
             padding: 25px 9%;
-
             border-bottom: 1px solid #25252d;
-
         }
 
         .logo {
-
             color: #ff3548;
-
             font-size: 25px;
-
             font-weight: 900;
-
             letter-spacing: 2px;
-
         }
 
         .version {
-
             color: #ff3548;
-
             border: 1px solid #ff3548;
-
             padding: 8px 14px;
-
             border-radius: 20px;
-
             font-size: 12px;
-
         }
 
         main {
-
             min-height: 75vh;
-
             display: flex;
-
             flex-direction: column;
-
             align-items: center;
-
             justify-content: center;
-
             text-align: center;
-
             padding: 40px 20px;
-
         }
 
         h1 {
-
             font-size: clamp(42px, 8vw, 85px);
-
             font-weight: 900;
-
             letter-spacing: 4px;
-
         }
 
         h1 span {
-
             color: #ff3548;
-
             text-shadow: 0 0 30px #ff354866;
-
         }
 
         .slogan {
-
             margin-top: 20px;
-
             color: #b7b7c2;
-
             font-size: 19px;
-
         }
 
         .download {
-
-            margin-top: 35px;
-
+            display: inline-block;
+            margin: 12px;
             padding: 16px 35px;
-
             background: #ff3548;
-
             color: white;
-
             text-decoration: none;
-
             font-weight: bold;
-
             border-radius: 8px;
-
             box-shadow: 0 0 25px #ff354855;
-
+            transition: 0.2s;
         }
 
         .download:hover {
-
             background: #e51f35;
+            transform: translateY(-2px);
+        }
 
+        .download.secondary {
+            background: #15151d;
+            border: 1px solid #ff3548;
+            box-shadow: none;
         }
 
         section {
-
             padding: 60px 9%;
-
             text-align: center;
-
         }
 
         h2 {
-
             font-size: 32px;
-
             margin-bottom: 30px;
-
         }
 
         .features {
-
             display: grid;
-
             grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
-
             gap: 20px;
-
         }
 
         .feature {
-
             background: #15151d;
-
             border: 1px solid #292932;
-
             padding: 30px;
-
             border-radius: 14px;
-
         }
 
         .feature h3 {
-
             color: #ff3548;
-
             margin-bottom: 12px;
-
         }
 
         .feature p {
-
             color: #aaaab5;
-
         }
 
         footer {
-
             padding: 25px;
-
             text-align: center;
-
             color: #777;
-
             border-top: 1px solid #25252d;
-
         }
-
     </style>
-
 </head>
 
 <body>
 
 <header>
-
     <div class="logo">FLIND VISUALS</div>
-
     <div class="version">BETA 0.0.1</div>
-
 </header>
 
 <main>
-
     <h1>FLIND <span>VISUALS</span></h1>
-
-    <p class="slogan">Визуалы, которые всегда на твоей стороне ❤️ </p>
-
-    <a class="download" href="#download">СКОРО СКАЧИВАНИЕ</a>
-
+    <p class="slogan">Визуалы, которые всегда на твоей стороне ❤️</p>
+    <a class="download" href="#download">СКАЧАТЬ FLIND VISUALS</a>
 </main>
 
 <section>
-
     <h2>ВОЗМОЖНОСТИ</h2>
 
     <div class="features">
-
         <div class="feature">
-
             <h3>HUD</h3>
-
             <p>Настраиваемый игровой интерфейс.</p>
-
         </div>
 
         <div class="feature">
-
             <h3>RENDER</h3>
-
             <p>Визуальные настройки Minecraft.</p>
-
         </div>
 
         <div class="feature">
-
             <h3>COMBAT</h3>
-
             <p>Информация и индикаторы боя.</p>
-
         </div>
 
         <div class="feature">
-
             <h3>SETTINGS</h3>
-
             <p>Настройки Flind Visuals.</p>
-
         </div>
-
     </div>
-
 </section>
 
 <section id="download">
+    <h2>СКАЧАТЬ FLIND VISUALS</h2>
+    <p style="color:#aaa;margin-bottom:20px;">Версия Beta 0.0.1 · Minecraft 26.3</p>
 
-    <h2>СКОРО ВЫХОД</h2>
+    <a class="download"
+       href="https://raw.githubusercontent.com/pukanovsokalovan-netizen/Flind-visuals/b279c8686d2a14403c3f6f734724da028bfacf3a/flind-visuals-1.0.0.jar"
+       download>
+        СКАЧАТЬ FLIND VISUALS
+    </a>
 
-    <p style="color:#aaa">Flind Visuals Beta 0.0.1</p>
+    <br>
 
+    <a class="download secondary"
+       href="https://raw.githubusercontent.com/pukanovsokalovan-netizen/Flind-visuals/b279c8686d2a14403c3f6f734724da028bfacf3a/fabric-api-0.168.0-26.3.jar"
+       download>
+        СКАЧАТЬ FABRIC API
+    </a>
+
+    <p style="color:#888;margin-top:20px;">
+        Для работы мода необходим Fabric API.
+    </p>
 </section>
 
 <footer>
-
     FLIND VISUALS © 2026
-
 </footer>
 
 <section id="account" style="padding:60px 20px;text-align:center;">
-  <h2>АККАУНТ <span style="color:#ff3548">FLIND</span></h2>
+    <h2>АККАУНТ <span style="color:#ff3548">FLIND</span></h2>
 
-  <div id="auth-form" style="max-width:380px;margin:auto;">
-    <input id="auth-email" type="email"
-      placeholder="Твоя почта" autocomplete="email"
-      style="display:block;width:100%;padding:14px;margin:12px 0;background:#15151d;color:white;border:1px solid #ff3548;border-radius:8px;">
+    <div id="auth-form" style="max-width:380px;margin:auto;">
+        <input id="auth-email" type="email"
+            placeholder="Твоя почта" autocomplete="email"
+            style="display:block;width:100%;padding:14px;margin:12px 0;background:#15151d;color:white;border:1px solid #ff3548;border-radius:8px;">
 
-    <input id="auth-password" type="password"
-      placeholder="Пароль" autocomplete="current-password"
-      style="display:block;width:100%;padding:14px;margin:12px 0;background:#15151d;color:white;border:1px solid #ff3548;border-radius:8px;">
+        <input id="auth-password" type="password"
+            placeholder="Пароль" autocomplete="current-password"
+            style="display:block;width:100%;padding:14px;margin:12px 0;background:#15151d;color:white;border:1px solid #ff3548;border-radius:8px;">
 
-    <button id="login-button" type="button"
-      style="padding:13px 25px;background:#ff3548;color:white;border:0;border-radius:8px;cursor:pointer;margin:5px;">
-      ВОЙТИ
+        <button id="login-button" type="button"
+            style="padding:13px 25px;background:#ff3548;color:white;border:0;border-radius:8px;cursor:pointer;margin:5px;">
+            ВОЙТИ
+        </button>
+
+        <button id="register-button" type="button"
+            style="padding:13px 25px;background:#25252d;color:white;border:1px solid #ff3548;border-radius:8px;cursor:pointer;margin:5px;">
+            РЕГИСТРАЦИЯ
+        </button>
+    </div>
+
+    <p id="auth-status" style="margin:20px;color:#aaa;"></p>
+
+    <div id="user-info" hidden style="color:white;margin:20px;"></div>
+
+    <button id="logout-button" type="button" hidden
+        style="padding:12px 25px;background:#ff3548;color:white;border:0;border-radius:8px;cursor:pointer;">
+        ВЫЙТИ
     </button>
-
-    <button id="register-button" type="button"
-      style="padding:13px 25px;background:#25252d;color:white;border:1px solid #ff3548;border-radius:8px;cursor:pointer;margin:5px;">
-      РЕГИСТРАЦИЯ
-    </button>
-  </div>
-
-  <p id="auth-status" style="margin:20px;color:#aaa;"></p>
-
-  <div id="user-info" hidden style="color:white;margin:20px;"></div>
-
-  <button id="logout-button" type="button" hidden
-    style="padding:12px 25px;background:#ff3548;color:white;border:0;border-radius:8px;cursor:pointer;">
-    ВЫЙТИ
-  </button>
 </section>
 
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
 <script src="auth.js"></script>
+
 </body>
 </html>
-
