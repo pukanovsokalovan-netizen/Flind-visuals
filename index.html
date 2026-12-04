@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+DOCTYPE html>
 
 <html lang="ru">
 
@@ -287,6 +287,44 @@
     FLIND VISUALS © 2026
 
 </footer>
+
+<section id="account" style="padding:60px 20px;text-align:center;">
+  <h2>АККАУНТ <span style="color:#ff3548">FLIND</span></h2>
+
+  <div id="auth-form" style="max-width:380px;margin:auto;">
+    <input id="auth-email" type="email"
+      placeholder="Твоя почта" autocomplete="email"
+      style="display:block;width:100%;padding:14px;margin:12px 0;background:#15151d;color:white;border:1px solid #ff3548;border-radius:8px;">
+
+    <input id="auth-password" type="password"
+      placeholder="Пароль" autocomplete="current-password"
+      style="display:block;width:100%;padding:14px;margin:12px 0;background:#15151d;color:white;border:1px solid #ff3548;border-radius:8px;">
+
+    <button id="login-button" type="button"
+      style="padding:13px 25px;background:#ff3548;color:white;border:0;border-radius:8px;cursor:pointer;margin:5px;">
+      ВОЙТИ
+    </button>
+
+    <button id="register-button" type="button"
+      style="padding:13px 25px;background:#25252d;color:white;border:1px solid #ff3548;border-radius:8px;cursor:pointer;margin:5px;">
+      РЕГИСТРАЦИЯ
+    </button>
+  </div>
+
+  <p id="auth-status" style="margin:20px;color:#aaa;"></p>
+
+  <div id="user-info" hidden style="color:white;margin:20px;"></div>
+
+  <button id="logout-button" type="button" hidden
+    style="padding:12px 25px;background:#ff3548;color:white;border:0;border-radius:8px;cursor:pointer;">
+    ВЫЙТИ
+  </button>
+</section>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="auth.js"></script>
+</body>
+</html>
 
 </body>
 
